@@ -648,7 +648,7 @@ export default function LandingPage() {
             </p>
           </div>
           <div className="flex gap-3">
-            <a href="/nesi-apresentacao-visual.pdf" target="_blank" rel="noreferrer" className="flex h-11 items-center gap-2 rounded border border-white/15 px-4 text-sm text-white/75">
+            <a href="/Nesi-adv/nesi-apresentacao-visual.pdf" target="_blank" rel="noreferrer" className="flex h-11 items-center gap-2 rounded border border-white/15 px-4 text-sm text-white/75">
               <BookOpenText className="h-4 w-4" />
               PDF
             </a>
