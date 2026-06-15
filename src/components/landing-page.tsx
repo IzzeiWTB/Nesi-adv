@@ -26,6 +26,7 @@ import {
 } from "lucide-react";
 import { FormEvent, useMemo, useState } from "react";
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const phoneDisplay = "(21) 2203-1360";
 const whatsappUrl =
   "https://wa.me/552122031360?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20do%20meu%20caso.";
@@ -648,7 +649,7 @@ export default function LandingPage() {
             </p>
           </div>
           <div className="flex gap-3">
-            <a href="/Nesi-adv/nesi-apresentacao-visual.pdf" target="_blank" rel="noreferrer" className="flex h-11 items-center gap-2 rounded border border-white/15 px-4 text-sm text-white/75">
+            <a href={`${basePath}/nesi-apresentacao-visual.pdf`} target="_blank" rel="noreferrer" className="flex h-11 items-center gap-2 rounded border border-white/15 px-4 text-sm text-white/75">
               <BookOpenText className="h-4 w-4" />
               PDF
             </a>
